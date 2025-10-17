@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SeleraKita | Cita Rasa Nusantara</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo-container">
+          <img
+            src="assets/logo trans.png"
+            alt="Logo SeleraKita"
+            class="logo-img"
+          />
+          <h1 class="logo-text">SeleraKita</h1>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="about.html">Tentang</a></li>
+          <li><a href="contact.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h2>Cita Rasa Nusantara</h2>
+        <p>
+          Menjelajahi kekayaan kuliner Indonesia dari Sabang sampai Merauke.
+        </p>
+        <button id="exploreBtn">Jelajahi Sekarang</button>
+      </div>
+    </section>
+
+    <section class="region-section" id="regionSection">
+      <h2>Pilihan Daerah</h2>
+      <div class="region-buttons">
+        <button onclick="showFood('Jatim')">Jawa Timur</button>
+        <button onclick="showFood('Jateng')">Jawa Tengah</button>
+        <button onclick="showFood('Jabar')">Jawa Barat</button>
+        <button onclick="showFood('Madura')">Madura</button>
+        <button onclick="showFood('Jakarta')">Jakarta</button>
+        <button onclick="showFood('Sumatera')">Sumatera</button>
+        <button onclick="showFood('Kalimantan')">Kalimantan</button>
+        <button onclick="showFood('Sulawesi')">Sulawesi</button>
+        <button onclick="showFood('Papua')">Papua</button>
+      </div>
+      <div id="foodContainer" class="food-container"></div>
+    </section>
+
+    <!-- 🌟 Tambahan: Top 3 Makanan Indonesia -->
+    <section class="top-foods">
+      <h2>🍴 Top Makanan Indonesia</h2>
+      <p class="subtitle">
+        Tiga hidangan paling terkenal yang mewakili cita rasa Nusantara.
+      </p>
+
+      <div class="top-cards">
+        <div class="food-card">
+          <img src="assets/makanan/Rendang.jpeg" alt="Rendang Padang" />
+          <h3>Rendang Padang</h3>
+          <p>
+            Masakan Minangkabau yang kaya rempah dan dimasak lama hingga empuk,
+            dinobatkan sebagai makanan terenak di dunia.
+          </p>
+        </div>
+
+        <div class="food-card">
+          <img src="assets/makanan/Pempek.jpeg" alt="Pempek Palembang" />
+          <h3>Pempek Palembang</h3>
+          <p>
+            Olahan ikan tenggiri khas Palembang disajikan dengan kuah cuko yang
+            asam manis pedas.
+          </p>
+        </div>
+
+        <div class="food-card">
+          <img
+            src="assets/makanan/Nasi Goreng.jpeg"
+            alt="Nasi Goreng Indonesia"
+          />
+          <h3>Nasi Goreng</h3>
+          <p>
+            Makanan favorit sejuta umat, nasi goreng khas Indonesia disajikan
+            dengan telur dan kerupuk.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="top-drinks">
+      <h2>Top 3 Minuman Nusantara</h2>
+      <div class="drink-cards">
+        <div class="drink-card">
+          <img src="assets/makanan/Es Cendol.jpeg" alt="Es Cendol" />
+          <h3>Es Cendol</h3>
+          <p>
+            Minuman segar berbahan tepung beras hijau, santan, dan gula aren.
+            Nikmat diminum saat cuaca panas!
+          </p>
+        </div>
+
+        <div class="drink-card">
+          <img src="assets/makanan/Wedang Jahe.jpeg" alt="Wedang Jahe" />
+          <h3>Wedang Jahe</h3>
+          <p>
+            Minuman hangat tradisional berbahan dasar jahe, gula merah, dan
+            rempah yang dipercaya menghangatkan tubuh dan menjaga stamina.
+          </p>
+        </div>
+
+        <div class="drink-card">
+          <img src="assets/makanan/Es teler.jpeg" alt="Es Teler" />
+          <h3>Es Teler</h3>
+          <p>
+            Campuran alpukat, kelapa muda, nangka, dan susu kental manis dengan
+            es batu. Segar dan kaya rasa tropis.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 SeleraKita | Satu Nusantara, Seribu Rasa.</p>
+    </footer>
+  </body>
+</html>

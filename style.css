@@ -1,0 +1,430 @@
+/* 🎨 WARNA UTAMA RASALOKA */
+:root {
+  --brown-dark: #3e2723;
+  --brown: #8b4513;
+  --yellow: #f2b705;
+  --red: #d64541;
+  --green: #6b8e23;
+  --cream: #faf3e0;
+}
+
+/* RESET & DASAR */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #faf3e0;
+  color: #856953;
+  line-height: 1.6;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%; /* opsional, biar logo kelihatan lembut */
+  object-fit: cover;
+}
+
+.logo-text {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+
+/* === NAVBAR === */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--brown-dark);
+  color: white;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--yellow);
+}
+
+.nav-links a.active {
+  color: #ffb300; /* kuning */
+  font-weight: bold;
+}
+
+/* === HERO SECTION === */
+.hero {
+  background: url('https://images.unsplash.com/photo-1562967916-eb82221dfb36?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #8b5e3c, #d2b48c);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 15px;
+  animation: fadeIn 1s ease-in;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  color: var(--yellow);
+  margin-bottom: 10px;
+}
+
+.hero button {
+  background: var(--yellow);
+  color: var(--brown-dark);
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.hero button:hover {
+  background: var(--red);
+  color: white;
+  transform: scale(1.05);
+}
+
+/* === PILIHAN DAERAH === */
+.region-section {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.region-section h2 {
+  font-size: 2rem;
+  color: var(--brown-dark);
+  margin-bottom: 20px;
+}
+
+.region-buttons button {
+  margin: 10px;
+  padding: 10px 20px;
+  background: var(--yellow);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.region-buttons button:hover {
+  background: var(--red);
+  color: white;
+}
+
+.food-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  gap: 20px;
+}
+
+/* === CARD MAKANAN === */
+.food-card {
+  background: white;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  animation: fadeInUp 0.6s ease;
+}
+
+.food-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+.food-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.food-card h3 {
+  padding: 10px;
+  color: var(--brown-dark);
+}
+
+.food-card p {
+  padding: 0 10px 15px;
+  color: var(--brown);
+}
+
+/* === TOP 3 MAKANAN INDONESIA === */
+.top-foods {
+  background-color: var(--cream);
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.top-foods h2 {
+  color: var(--brown-dark);
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: var(--brown);
+  font-style: italic;
+  margin-bottom: 30px;
+}
+
+.top-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.top-cards .food-card {
+  background: white;
+  width: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  animation: fadeInUp 0.8s ease;
+}
+
+.top-cards .food-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.top-cards .food-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.top-cards .food-card h3 {
+  margin-top: 15px;
+  color: var(--brown-dark);
+}
+
+.top-cards .food-card p {
+  padding: 10px 20px 25px;
+  font-size: 0.95rem;
+  color: var(--brown);
+  line-height: 1.5;
+}
+
+/* ====== Section Minuman ====== */
+.top-drinks {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #fff8e1; /* warna lembut */
+}
+
+.top-drinks h2 {
+  font-size: 2em;
+  color: #3e2723;
+  margin-bottom: 30px;
+}
+
+.drink-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.drink-card {
+  background-color: #fef9e7;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  width: 300px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.drink-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}
+
+.drink-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.drink-card h3 {
+  font-size: 1.3em;
+  color: #ff9800;
+  margin-bottom: 10px;
+}
+
+.drink-card p {
+  font-size: 0.95em;
+  color: #4e342e;
+}
+
+/* --- Untuk semua gambar di card (makanan & minuman) --- */
+.food-card img,
+.drink-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover; 
+  border-radius: 10px; 
+  display: block;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 50px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.about-logo {
+  width: 320px;
+  height: auto;
+  object-fit: contain;
+}
+
+.about-content {
+  max-width: 600px;
+}
+
+.about-content h2 {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.about-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* === FORM KONTAK === */
+.contact {
+  padding: 40px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid var(--brown);
+  border-radius: 5px;
+}
+
+button {
+  background: var(--yellow);
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: var(--red);
+  color: white;
+}
+
+/* === FOOTER === */
+footer {
+  background: var(--brown-dark);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+/* === ANIMASI === */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+
+  .top-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .food-card, .top-cards .food-card {
+    width: 90%;
+  }
+}
